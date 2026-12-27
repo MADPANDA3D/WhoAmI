@@ -16,8 +16,9 @@ Preserve existing work. Never follow links to write files. Show conflicts
 and proposed merges instead of replacing instructions or hiding old notes.
 
 In .whoami/ create GLOBAL.md for shared preferences, STANDARDS.md for safety
-and verification, and PROJECTS.md headed "# Projects" with one relative root
-per line like - `.` or - `apps/site`. In each project create .whoami/ with
+and verification, and PROJECTS.md headed "# Projects". List one project per
+line relative to the workspace root, like - `.` or - `apps/site`.
+In each project create .whoami/ with
 CONTEXT.md (task → evidence → check), HANDOVER.md (verified state, open work,
 limits and next step), MEMORY.md (decisions) and BUGS.md (reproductions).
 Ignore new notes with a * in each .whoami/.gitignore. Check for tracked

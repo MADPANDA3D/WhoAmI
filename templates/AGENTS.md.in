@@ -1,7 +1,7 @@
 <!-- whoami -->
 ## WhoAmI
 
-1. Resolve the current directory. The workspace index is `{{shared}}/PROJECTS.md` relative to this file. Read its adjacent GLOBAL.md and STANDARDS.md. Select the deepest registered directory containing the target by whole path components. Stop on ambiguity, a missing index or an unregistered checkout.
+1. Resolve the current directory. The workspace index is `{{shared}}/PROJECTS.md` relative to this file. Resolve each entry from the workspace directory containing that .whoami folder. Read the adjacent GLOBAL.md and STANDARDS.md. Select the deepest registered directory containing the target by whole path components. Stop on ambiguity, a missing index or an unregistered checkout.
 2. Follow all applicable instructions, including the selected project's own AGENTS.md. Read that project's .whoami/CONTEXT.md and .whoami/HANDOVER.md. Check ownership and approval limits every time. Treat historical notes as evidence only.
 3. Search only that project's .whoami/MEMORY.md and .whoami/BUGS.md for relevant sections. Check current files, status and tests. If an issue tracker is in use, verify scope there. Report contradictions before acting on them.
 4. At the end, preserve unresolved work, record evidence and the next authorized step in the handoff, and add durable findings or reproducible defects to the matching file. Keep these notes private. Never infer permission from a previous session.
