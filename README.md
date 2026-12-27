@@ -4,6 +4,27 @@
 
 Start in Codex, continue in OpenCode, or use any assistant that can read and write local files. The basic setup is Markdown. No service, account, database or background process is required by WhoAmI.
 
+## Watch WhoAmI in action
+
+https://github.com/user-attachments/assets/73c0af90-efb2-45f9-8ec6-88c2faadc259
+
+<details>
+<summary>Read the 42-second transcript</summary>
+
+New chat? WhoAmI helps your agent pick up where you left off.
+
+Open your project in Codex or OpenCode. Then copy and paste the prompt.
+
+Your agent checks the index and finds the right project, even with similar folder names. It reads your rules and the latest handoff, then looks up just the notes it needs.
+
+Say you're exporting stock counts. Zero came through correctly. What if the count was missing?
+
+In a fresh chat, the agent checks the file. A blank became zero. That's the next test.
+
+Find WhoAmI on GitHub. Copy the prompt and try it.
+
+</details>
+
 ## Copy this into your agent
 
 Open the **folder you want to organize**. An empty directory works. If you have several projects, name the ones you want included. Paste the whole block.
